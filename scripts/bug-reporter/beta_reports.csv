@@ -1,0 +1,335 @@
+report_id,device_model,os_version,category,severity,date_submitted,description
+2001,iPhone 15 Pro,iOS 20.1 beta 3,crash,low,2026-10-20,Messages force closes
+2002,iPhone 14,iOS 20.1 beta 3,battery,high,2026-10-20,Battery drains during Apple Pencil use
+2003,iPhone 15 Pro,iOS 20.1 beta 3,performance,low,2026-10-20,Lag when switching apps
+2004,iPhone 13,iOS 20.1 beta 2,crash,medium,2026-10-20,App crash on orientation change
+2005,iPhone 13,iOS 20.1 beta 2,battery,high,2026-10-20,Phone hot and draining fast
+2006,iPhone 13,iOS 20.1 beta 2,UI bug,low,2026-10-20,Button misaligned in Settings
+2007,iPhone 14,iOS 20.1 beta 3,battery,medium,2026-10-20,Battery drains fast after update
+2008,iPhone 13,iOS 20.1 beta 2,audio,medium,2026-10-20,Mic cuts out during calls
+2009,MacBook Pro,macOS 16 beta 4,crash,high,2026-10-20,Crash when switching Wi-Fi networks
+2010,iPad Pro,iPadOS 20.1 beta 3,battery,high,2026-10-20,Battery drains during Apple Pencil use
+2011,iPhone 15 Pro,iOS 20.1 beta 3,audio,medium,2026-10-20,Speaker crackling at high volume
+2012,iPad Air,iPadOS 20.1 beta 3,performance,high,2026-10-20,Lag when switching apps
+2013,iPhone 13,iOS 20.1 beta 2,battery,critical,2026-10-20,Battery drains fast after update
+2014,iPhone 15 Pro,iOS 20.1 beta 3,UI bug,medium,2026-10-20,Menu bar icon missing
+2015,iPhone 14,iOS 20.1 beta 3,UI bug,low,2026-10-20,Dark mode text contrast issue
+2016,iPhone 15 Pro,iOS 20.1 beta 3,performance,low,2026-10-20,App takes long to open
+2017,iPhone 13,iOS 20.1 beta 2,crash,medium,2026-10-20,App crash on orientation change
+2018,iPhone 13,iOS 20.1 beta 2,battery,high,2026-10-20,Battery drains fast overnight
+2019,iPhone 13,iOS 20.1 beta 2,connectivity,high,2026-10-20,AirDrop not detecting nearby devices
+2020,iPad Pro,iPadOS 20.1 beta 3,crash,critical,2026-10-20,Crash when switching Wi-Fi networks
+2021,iPad Air,iPadOS 20.1 beta 3,crash,medium,2026-10-20,Crash during video playback
+2022,iPhone 14,iOS 20.1 beta 3,crash,low,2026-10-20,App crash on orientation change
+2023,Apple Watch Series 10,watchOS 13 beta 2,crash,medium,2026-10-20,Crash when switching Wi-Fi networks
+2024,MacBook Pro,macOS 16 beta 4,UI bug,critical,2026-10-20,Keyboard overlaps text field
+2025,Apple Watch Series 10,watchOS 13 beta 2,performance,high,2026-10-20,Noticeable frame drops in Maps
+2026,iPhone 14,iOS 20.1 beta 3,performance,high,2026-10-21,Spinning beach ball on launch
+2027,iPhone 15 Pro,iOS 20.1 beta 3,UI bug,medium,2026-10-21,Notification banner stuck on screen
+2028,Apple Watch Series 10,watchOS 13 beta 2,crash,medium,2026-10-21,App crashes on launch
+2029,iPhone 15 Pro,iOS 20.1 beta 3,battery,medium,2026-10-21,Battery drains in sleep mode
+2030,iPad Air,iPadOS 20.1 beta 3,crash,medium,2026-10-21,Crash during video playback
+2031,iPhone 15,iOS 20.1 beta 3,audio,high,2026-10-21,Speaker crackling at high volume
+2032,Apple Watch Series 10,watchOS 13 beta 2,battery,medium,2026-10-21,Battery drains fast overnight
+2033,iPad Pro,iPadOS 20.1 beta 3,connectivity,medium,2026-10-21,Bluetooth pairing fails
+2034,iPhone 14,iOS 20.1 beta 3,UI bug,low,2026-10-21,Button misaligned in Settings
+2035,iPad Air,iPadOS 20.1 beta 3,performance,low,2026-10-21,Lag typing in Notes
+2036,iPad Pro,iPadOS 20.1 beta 3,crash,low,2026-10-21,Crash when switching Wi-Fi networks
+2037,iPhone 15 Pro,iOS 20.1 beta 3,crash,medium,2026-10-21,Safari crashes with multiple tabs
+2038,Apple Watch Series 10,watchOS 13 beta 2,battery,low,2026-10-21,Phone hot and draining fast
+2039,Apple Watch Series 10,watchOS 13 beta 2,crash,medium,2026-10-21,Crash when switching Wi-Fi networks
+2040,MacBook Pro,macOS 16 beta 4,audio,critical,2026-10-21,Audio delay with Bluetooth headphones
+2041,iPad Pro,iPadOS 20.1 beta 3,UI bug,high,2026-10-21,Menu bar icon missing
+2042,Apple Watch Series 10,watchOS 13 beta 2,UI bug,low,2026-10-22,Dock icons flicker
+2043,iPad Air,iPadOS 20.1 beta 3,crash,medium,2026-10-22,Crash when switching Wi-Fi networks
+2044,iPhone 13,iOS 20.1 beta 2,crash,high,2026-10-22,App crashes on launch
+2045,iPhone 13,iOS 20.1 beta 2,crash,low,2026-10-22,Crash on incoming call
+2046,iPhone 15 Pro,iOS 20.1 beta 3,performance,low,2026-10-22,Spinning beach ball on launch
+2047,iPhone 13,iOS 20.1 beta 2,performance,high,2026-10-22,Scrolling stutter in Photos
+2048,MacBook Air,macOS 16 beta 4,crash,medium,2026-10-22,App freezes then crashes
+2049,iPhone 13,iOS 20.1 beta 2,crash,medium,2026-10-22,Crash on incoming call
+2050,MacBook Pro,macOS 16 beta 4,UI bug,high,2026-10-22,Button misaligned in Settings
+2051,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-22,Safari crashes with multiple tabs
+2052,iPhone 13,iOS 20.1 beta 2,crash,medium,2026-10-22,Camera app crashes on zoom
+2053,MacBook Pro,macOS 16 beta 4,crash,medium,2026-10-22,Safari crashes with multiple tabs
+2054,MacBook Air,macOS 16 beta 4,battery,high,2026-10-22,Battery drains fast overnight
+2055,iPhone 15,iOS 20.1 beta 3,battery,medium,2026-10-22,Battery drains fast overnight
+2056,iPhone 15 Pro,iOS 20.1 beta 3,audio,high,2026-10-22,Audio delay with Bluetooth headphones
+2057,MacBook Pro,macOS 16 beta 4,performance,low,2026-10-22,Spinning beach ball on launch
+2058,iPhone 15,iOS 20.1 beta 3,crash,low,2026-10-22,App freezes then crashes
+2059,iPad Pro,iPadOS 20.1 beta 3,audio,high,2026-10-22,Speaker crackling at high volume
+2060,MacBook Pro,macOS 16 beta 4,battery,high,2026-10-22,Battery drains during Apple Pencil use
+2061,MacBook Air,macOS 16 beta 4,crash,low,2026-10-22,App crashes on launch
+2062,Apple Watch Series 10,watchOS 13 beta 2,crash,low,2026-10-22,App crashes on launch
+2063,MacBook Air,macOS 16 beta 4,performance,high,2026-10-22,Slow app switching
+2064,Apple Watch Series 10,watchOS 13 beta 2,crash,low,2026-10-23,Crash when switching Wi-Fi networks
+2065,iPhone 15 Pro,iOS 20.1 beta 3,battery,low,2026-10-23,Battery drains fast overnight
+2066,iPhone 13,iOS 20.1 beta 2,performance,low,2026-10-23,Lag when switching apps
+2067,MacBook Pro,macOS 16 beta 4,battery,medium,2026-10-23,Battery drains in sleep mode
+2068,iPad Pro,iPadOS 20.1 beta 3,crash,high,2026-10-23,Messages force closes
+2069,iPad Pro,iPadOS 20.1 beta 3,UI bug,high,2026-10-23,Dark mode text contrast issue
+2070,MacBook Air,macOS 16 beta 4,UI bug,high,2026-10-23,Dock icons flicker
+2071,iPhone 15,iOS 20.1 beta 3,performance,critical,2026-10-23,Lag when switching apps
+2072,iPhone 15 Pro,iOS 20.1 beta 3,performance,medium,2026-10-23,Slow app switching
+2073,iPad Air,iPadOS 20.1 beta 3,connectivity,high,2026-10-23,Cellular signal drops after update
+2074,iPad Pro,iPadOS 20.1 beta 3,crash,high,2026-10-23,Random reboot during call
+2075,Apple Watch Series 10,watchOS 13 beta 2,crash,high,2026-10-23,Random reboot during call
+2076,iPhone 15 Pro,iOS 20.1 beta 3,audio,low,2026-10-23,Mic cuts out during calls
+2077,iPhone 15 Pro,iOS 20.1 beta 3,battery,low,2026-10-23,Battery drains in sleep mode
+2078,iPhone 13,iOS 20.1 beta 2,battery,low,2026-10-23,Standby drain higher than usual
+2079,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-23,Random reboot during call
+2080,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-23,App freezes then crashes
+2081,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-23,Crash on incoming call
+2082,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,Random reboot during call
+2083,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,App crash on orientation change
+2084,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-23,Safari crashes with multiple tabs
+2085,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,Camera app crashes on zoom
+2086,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,Crash when switching Wi-Fi networks
+2087,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,App crashes on launch
+2088,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-23,App crashes on launch
+2089,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-23,Messages force closes
+2090,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,App crash on orientation change
+2091,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-23,Camera app crashes on zoom
+2092,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-23,Camera app crashes on zoom
+2093,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-23,Crash on incoming call
+2094,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-23,Messages force closes
+2095,iPhone 14,iOS 20.1 beta 3,battery,low,2026-10-24,Battery drains fast overnight
+2096,MacBook Air,macOS 16 beta 4,crash,high,2026-10-24,Crash during video playback
+2097,iPad Air,iPadOS 20.1 beta 3,UI bug,high,2026-10-24,Split view glitch
+2098,iPhone 13,iOS 20.1 beta 2,crash,low,2026-10-24,Crash on incoming call
+2099,iPad Pro,iPadOS 20.1 beta 3,connectivity,critical,2026-10-24,Cellular signal drops after update
+2100,iPad Air,iPadOS 20.1 beta 3,battery,medium,2026-10-24,Battery drains during Apple Pencil use
+2101,iPad Air,iPadOS 20.1 beta 3,audio,low,2026-10-24,Speaker crackling at high volume
+2102,iPhone 14,iOS 20.1 beta 3,performance,critical,2026-10-24,Lag when switching apps
+2103,iPhone 15 Pro,iOS 20.1 beta 3,performance,medium,2026-10-24,Noticeable frame drops in Maps
+2104,iPad Air,iPadOS 20.1 beta 3,UI bug,critical,2026-10-24,Dock icons flicker
+2105,MacBook Pro,macOS 16 beta 4,connectivity,low,2026-10-24,Wi-Fi drops intermittently
+2106,MacBook Pro,macOS 16 beta 4,crash,critical,2026-10-24,App crash on orientation change
+2107,iPhone 13,iOS 20.1 beta 2,UI bug,low,2026-10-24,Menu bar icon missing
+2108,iPad Air,iPadOS 20.1 beta 3,battery,low,2026-10-24,Battery drains in sleep mode
+2109,Apple Watch Series 10,watchOS 13 beta 2,UI bug,medium,2026-10-24,Widget not updating
+2110,iPad Pro,iPadOS 20.1 beta 3,performance,low,2026-10-24,App takes long to open
+2111,MacBook Pro,macOS 16 beta 4,battery,critical,2026-10-24,Battery drains during Apple Pencil use
+2112,iPad Pro,iPadOS 20.1 beta 3,UI bug,high,2026-10-24,Dark mode text contrast issue
+2113,iPad Pro,iPadOS 20.1 beta 3,crash,high,2026-10-24,Crash when switching Wi-Fi networks
+2114,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-24,Crash during video playback
+2115,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-24,Camera app crashes on zoom
+2116,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-24,Crash when switching Wi-Fi networks
+2117,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-24,Messages force closes
+2118,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-24,Messages force closes
+2119,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-24,Messages force closes
+2120,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-24,Safari crashes with multiple tabs
+2121,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-24,Crash when switching Wi-Fi networks
+2122,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-24,App freezes then crashes
+2123,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-24,Camera app crashes on zoom
+2124,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-24,Safari crashes with multiple tabs
+2125,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-24,App crash on orientation change
+2126,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-24,Messages force closes
+2127,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-24,Crash during video playback
+2128,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-24,Crash during video playback
+2129,Apple Watch Series 10,watchOS 13 beta 2,UI bug,critical,2026-10-25,Notification banner stuck on screen
+2130,iPhone 14,iOS 20.1 beta 3,battery,medium,2026-10-25,Battery drains in sleep mode
+2131,iPhone 13,iOS 20.1 beta 2,connectivity,low,2026-10-25,Hotspot disconnects randomly
+2132,MacBook Air,macOS 16 beta 4,performance,low,2026-10-25,Lag when switching apps
+2133,iPad Pro,iPadOS 20.1 beta 3,crash,medium,2026-10-25,App crash on orientation change
+2134,iPhone 15 Pro,iOS 20.1 beta 3,crash,low,2026-10-25,Camera app crashes on zoom
+2135,iPhone 13,iOS 20.1 beta 2,crash,medium,2026-10-25,App crash on orientation change
+2136,MacBook Air,macOS 16 beta 4,UI bug,low,2026-10-25,Widget not updating
+2137,MacBook Pro,macOS 16 beta 4,connectivity,medium,2026-10-25,Wi-Fi drops intermittently
+2138,MacBook Pro,macOS 16 beta 4,performance,critical,2026-10-25,Lag typing in Notes
+2139,MacBook Pro,macOS 16 beta 4,connectivity,critical,2026-10-25,AirDrop not detecting nearby devices
+2140,Apple Watch Series 10,watchOS 13 beta 2,battery,medium,2026-10-25,Battery drains during Apple Pencil use
+2141,iPhone 13,iOS 20.1 beta 2,performance,low,2026-10-25,Spinning beach ball on launch
+2142,iPhone 15,iOS 20.1 beta 3,UI bug,high,2026-10-25,Widget not updating
+2143,iPhone 14,iOS 20.1 beta 3,connectivity,critical,2026-10-25,Hotspot disconnects randomly
+2144,Apple Watch Series 10,watchOS 13 beta 2,crash,medium,2026-10-25,Crash when switching Wi-Fi networks
+2145,iPhone 15,iOS 20.1 beta 3,crash,medium,2026-10-25,Crash during video playback
+2146,iPhone 14,iOS 20.1 beta 3,crash,medium,2026-10-25,Messages force closes
+2147,MacBook Air,macOS 16 beta 4,UI bug,high,2026-10-25,Widget not updating
+2148,iPad Pro,iPadOS 20.1 beta 3,battery,high,2026-10-25,Battery drains in sleep mode
+2149,iPhone 15 Pro,iOS 20.1 beta 3,performance,high,2026-10-25,Lag when switching apps
+2150,iPad Air,iPadOS 20.1 beta 3,crash,low,2026-10-25,App crashes on launch
+2151,iPhone 15,iOS 20.1 beta 3,audio,low,2026-10-25,Mic cuts out during calls
+2152,iPhone 14,iOS 20.1 beta 3,crash,medium,2026-10-25,Safari crashes with multiple tabs
+2153,iPhone 13,iOS 20.1 beta 2,performance,low,2026-10-26,Lag typing in Notes
+2154,iPhone 14,iOS 20.1 beta 3,performance,critical,2026-10-26,App takes long to open
+2155,iPhone 15 Pro,iOS 20.1 beta 3,battery,low,2026-10-26,Battery drains in sleep mode
+2156,iPhone 15 Pro,iOS 20.1 beta 3,performance,critical,2026-10-26,Scrolling stutter in Photos
+2157,MacBook Pro,macOS 16 beta 4,UI bug,high,2026-10-26,Dock icons flicker
+2158,iPhone 13,iOS 20.1 beta 2,crash,high,2026-10-26,Crash when switching Wi-Fi networks
+2159,iPhone 15 Pro,iOS 20.1 beta 3,battery,medium,2026-10-26,Battery drains fast overnight
+2160,iPad Air,iPadOS 20.1 beta 3,performance,medium,2026-10-26,Lag when switching apps
+2161,Apple Watch Series 10,watchOS 13 beta 2,battery,low,2026-10-26,Phone hot and draining fast
+2162,MacBook Air,macOS 16 beta 4,crash,critical,2026-10-26,Crash during video playback
+2163,iPhone 14,iOS 20.1 beta 3,UI bug,high,2026-10-26,Dark mode text contrast issue
+2164,Apple Watch Series 10,watchOS 13 beta 2,battery,medium,2026-10-26,Standby drain higher than usual
+2165,iPad Pro,iPadOS 20.1 beta 3,UI bug,low,2026-10-26,Dock icons flicker
+2166,iPad Pro,iPadOS 20.1 beta 3,connectivity,low,2026-10-26,AirDrop not detecting nearby devices
+2167,MacBook Pro,macOS 16 beta 4,UI bug,medium,2026-10-26,Menu bar icon missing
+2168,iPhone 14,iOS 20.1 beta 3,performance,medium,2026-10-26,Lag typing in Notes
+2169,iPad Air,iPadOS 20.1 beta 3,UI bug,medium,2026-10-26,Dark mode text contrast issue
+2170,Apple Watch Series 10,watchOS 13 beta 2,crash,critical,2026-10-26,Safari crashes with multiple tabs
+2171,iPhone 13,iOS 20.1 beta 2,battery,medium,2026-10-26,Battery drains fast after update
+2172,MacBook Air,macOS 16 beta 4,battery,medium,2026-10-26,Battery drains fast overnight
+2173,iPhone 15 Pro,iOS 20.1 beta 3,UI bug,medium,2026-10-26,Split view glitch
+2174,iPad Pro,iPadOS 20.1 beta 3,battery,medium,2026-10-26,Battery drains during Apple Pencil use
+2175,Apple Watch Series 10,watchOS 13 beta 2,UI bug,critical,2026-10-26,Menu bar icon missing
+2176,iPad Air,iPadOS 20.1 beta 3,battery,low,2026-10-26,Battery drains in sleep mode
+2177,iPhone 15 Pro,iOS 20.1 beta 3,battery,low,2026-10-27,Standby drain higher than usual
+2178,Apple Watch Series 10,watchOS 13 beta 2,audio,high,2026-10-27,Audio delay with Bluetooth headphones
+2179,iPhone 13,iOS 20.1 beta 2,battery,low,2026-10-27,Battery drains during Apple Pencil use
+2180,Apple Watch Series 10,watchOS 13 beta 2,performance,critical,2026-10-27,Noticeable frame drops in Maps
+2181,iPhone 13,iOS 20.1 beta 2,UI bug,medium,2026-10-27,Dark mode text contrast issue
+2182,iPhone 15,iOS 20.1 beta 3,battery,low,2026-10-27,Battery drains fast overnight
+2183,iPhone 15,iOS 20.1 beta 3,performance,high,2026-10-27,Slow app switching
+2184,MacBook Air,macOS 16 beta 4,crash,low,2026-10-27,Random reboot during call
+2185,MacBook Air,macOS 16 beta 4,performance,medium,2026-10-27,Lag when switching apps
+2186,iPad Pro,iPadOS 20.1 beta 3,audio,medium,2026-10-27,Mic cuts out during calls
+2187,MacBook Pro,macOS 16 beta 4,performance,medium,2026-10-27,App takes long to open
+2188,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-27,Random reboot during call
+2189,iPhone 15 Pro,iOS 20.1 beta 3,audio,low,2026-10-27,No sound after waking from sleep
+2190,iPhone 13,iOS 20.1 beta 2,battery,medium,2026-10-27,Phone hot and draining fast
+2191,iPad Pro,iPadOS 20.1 beta 3,connectivity,critical,2026-10-27,Cellular signal drops after update
+2192,iPhone 15,iOS 20.1 beta 3,performance,high,2026-10-27,Noticeable frame drops in Maps
+2193,iPhone 13,iOS 20.1 beta 2,performance,low,2026-10-27,Lag when switching apps
+2194,iPhone 14,iOS 20.1 beta 3,crash,medium,2026-10-27,Camera app crashes on zoom
+2195,MacBook Pro,macOS 16 beta 4,UI bug,medium,2026-10-28,Dark mode text contrast issue
+2196,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-28,Crash during video playback
+2197,iPhone 15 Pro,iOS 20.1 beta 3,battery,critical,2026-10-28,Standby drain higher than usual
+2198,iPhone 13,iOS 20.1 beta 2,UI bug,medium,2026-10-28,Keyboard overlaps text field
+2199,iPad Pro,iPadOS 20.1 beta 3,connectivity,low,2026-10-28,Bluetooth pairing fails
+2200,iPad Pro,iPadOS 20.1 beta 3,performance,high,2026-10-28,Lag typing in Notes
+2201,MacBook Air,macOS 16 beta 4,crash,high,2026-10-28,App freezes then crashes
+2202,iPad Pro,iPadOS 20.1 beta 3,performance,medium,2026-10-28,Lag when switching apps
+2203,iPhone 15,iOS 20.1 beta 3,connectivity,high,2026-10-28,Hotspot disconnects randomly
+2204,iPad Pro,iPadOS 20.1 beta 3,crash,low,2026-10-28,Crash when switching Wi-Fi networks
+2205,iPhone 15,iOS 20.1 beta 3,audio,high,2026-10-28,Speaker crackling at high volume
+2206,iPhone 15,iOS 20.1 beta 3,battery,low,2026-10-28,Battery drains during Apple Pencil use
+2207,MacBook Air,macOS 16 beta 4,audio,low,2026-10-28,No sound after waking from sleep
+2208,MacBook Air,macOS 16 beta 4,audio,medium,2026-10-28,No sound after waking from sleep
+2209,iPad Air,iPadOS 20.1 beta 3,UI bug,low,2026-10-28,Keyboard overlaps text field
+2210,MacBook Pro,macOS 16 beta 4,battery,low,2026-10-29,Phone hot and draining fast
+2211,Apple Watch Series 10,watchOS 13 beta 2,crash,low,2026-10-29,Random reboot during call
+2212,iPad Air,iPadOS 20.1 beta 3,crash,high,2026-10-29,App crash on orientation change
+2213,iPhone 15,iOS 20.1 beta 3,battery,medium,2026-10-29,Phone hot and draining fast
+2214,iPhone 15,iOS 20.1 beta 3,crash,medium,2026-10-29,Crash during video playback
+2215,MacBook Air,macOS 16 beta 4,battery,low,2026-10-29,Battery drains during Apple Pencil use
+2216,iPhone 14,iOS 20.1 beta 3,audio,medium,2026-10-29,No sound after waking from sleep
+2217,iPhone 15 Pro,iOS 20.1 beta 3,crash,medium,2026-10-29,Messages force closes
+2218,iPhone 14,iOS 20.1 beta 3,UI bug,low,2026-10-29,Widget not updating
+2219,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-29,Safari crashes with multiple tabs
+2220,MacBook Air,macOS 16 beta 4,audio,medium,2026-10-29,Audio delay with Bluetooth headphones
+2221,MacBook Air,macOS 16 beta 4,audio,low,2026-10-29,Speaker crackling at high volume
+2222,MacBook Pro,macOS 16 beta 4,connectivity,critical,2026-10-29,Bluetooth pairing fails
+2223,MacBook Air,macOS 16 beta 4,performance,medium,2026-10-29,Scrolling stutter in Photos
+2224,Apple Watch Series 10,watchOS 13 beta 2,battery,low,2026-10-29,Battery drains fast overnight
+2225,iPad Pro,iPadOS 20.1 beta 3,battery,high,2026-10-29,Battery drains in sleep mode
+2226,Apple Watch Series 10,watchOS 13 beta 2,crash,low,2026-10-29,Random reboot during call
+2227,MacBook Air,macOS 16 beta 4,connectivity,medium,2026-10-29,AirDrop not detecting nearby devices
+2228,iPad Air,iPadOS 20.1 beta 3,UI bug,high,2026-10-29,Widget not updating
+2229,MacBook Air,macOS 16 beta 4,audio,high,2026-10-29,Audio delay with Bluetooth headphones
+2230,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-29,App freezes then crashes
+2231,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-29,Crash during video playback
+2232,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,Camera app crashes on zoom
+2233,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,Camera app crashes on zoom
+2234,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,Crash during video playback
+2235,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-29,Crash during video playback
+2236,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-29,App freezes then crashes
+2237,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-29,Random reboot during call
+2238,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,App freezes then crashes
+2239,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-29,App crash on orientation change
+2240,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,Crash during video playback
+2241,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-29,Messages force closes
+2242,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,Safari crashes with multiple tabs
+2243,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-29,Safari crashes with multiple tabs
+2244,iPhone 14,iOS 20.1 beta 3,battery,critical,2026-10-30,Battery drains fast overnight
+2245,iPad Air,iPadOS 20.1 beta 3,battery,low,2026-10-30,Battery drains in sleep mode
+2246,MacBook Pro,macOS 16 beta 4,crash,medium,2026-10-30,Crash when switching Wi-Fi networks
+2247,iPhone 14,iOS 20.1 beta 3,crash,low,2026-10-30,App freezes then crashes
+2248,iPhone 13,iOS 20.1 beta 2,performance,medium,2026-10-30,Slow app switching
+2249,MacBook Air,macOS 16 beta 4,battery,medium,2026-10-30,Standby drain higher than usual
+2250,iPhone 15,iOS 20.1 beta 3,connectivity,medium,2026-10-30,Cellular signal drops after update
+2251,Apple Watch Series 10,watchOS 13 beta 2,crash,medium,2026-10-30,Crash on incoming call
+2252,iPad Pro,iPadOS 20.1 beta 3,battery,medium,2026-10-30,Battery drains in sleep mode
+2253,MacBook Air,macOS 16 beta 4,connectivity,low,2026-10-30,AirDrop not detecting nearby devices
+2254,MacBook Air,macOS 16 beta 4,crash,medium,2026-10-30,Crash on incoming call
+2255,iPad Pro,iPadOS 20.1 beta 3,audio,low,2026-10-30,No sound after waking from sleep
+2256,iPad Pro,iPadOS 20.1 beta 3,crash,high,2026-10-30,App crashes on launch
+2257,MacBook Air,macOS 16 beta 4,connectivity,critical,2026-10-30,Bluetooth pairing fails
+2258,iPad Air,iPadOS 20.1 beta 3,crash,low,2026-10-30,Random reboot during call
+2259,iPhone 14,iOS 20.1 beta 3,performance,critical,2026-10-30,App takes long to open
+2260,iPhone 15,iOS 20.1 beta 3,UI bug,medium,2026-10-30,Menu bar icon missing
+2261,iPhone 14,iOS 20.1 beta 3,crash,low,2026-10-30,App freezes then crashes
+2262,iPhone 14,iOS 20.1 beta 3,crash,high,2026-10-30,Crash on incoming call
+2263,Apple Watch Series 10,watchOS 13 beta 2,performance,low,2026-10-30,Slow app switching
+2264,iPad Pro,iPadOS 20.1 beta 3,audio,critical,2026-10-30,Speaker crackling at high volume
+2265,iPad Air,iPadOS 20.1 beta 3,battery,medium,2026-10-30,Battery drains fast overnight
+2266,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-30,App freezes then crashes
+2267,iPhone 15 Pro,iOS 20.1 beta 3,crash,high,2026-10-30,App freezes then crashes
+2268,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-30,Safari crashes with multiple tabs
+2269,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-30,Random reboot during call
+2270,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-30,Crash on incoming call
+2271,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-30,Crash during video playback
+2272,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-30,App crash on orientation change
+2273,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-30,Messages force closes
+2274,iPhone 15,iOS 20.1 beta 3,crash,critical,2026-10-30,Crash during video playback
+2275,iPhone 15 Pro,iOS 20.1 beta 3,crash,critical,2026-10-30,Safari crashes with multiple tabs
+2276,iPhone 15,iOS 20.1 beta 3,crash,high,2026-10-30,App crashes on launch
+2277,MacBook Air,macOS 16 beta 4,crash,low,2026-10-31,App crash on orientation change
+2278,iPhone 14,iOS 20.1 beta 3,UI bug,medium,2026-10-31,Widget not updating
+2279,iPhone 14,iOS 20.1 beta 3,connectivity,medium,2026-10-31,AirDrop not detecting nearby devices
+2280,MacBook Pro,macOS 16 beta 4,audio,low,2026-10-31,Speaker crackling at high volume
+2281,iPhone 13,iOS 20.1 beta 2,UI bug,critical,2026-10-31,Menu bar icon missing
+2282,iPhone 15 Pro,iOS 20.1 beta 3,audio,medium,2026-10-31,Speaker crackling at high volume
+2283,iPhone 15,iOS 20.1 beta 3,UI bug,low,2026-10-31,Dock icons flicker
+2284,MacBook Air,macOS 16 beta 4,crash,low,2026-10-31,Crash when switching Wi-Fi networks
+2285,iPhone 15,iOS 20.1 beta 3,crash,medium,2026-10-31,Camera app crashes on zoom
+2286,iPhone 13,iOS 20.1 beta 2,crash,high,2026-10-31,Messages force closes
+2287,iPhone 13,iOS 20.1 beta 2,battery,low,2026-10-31,Battery drains fast after update
+2288,iPhone 15,iOS 20.1 beta 3,UI bug,critical,2026-10-31,Keyboard overlaps text field
+2289,Apple Watch Series 10,watchOS 13 beta 2,crash,low,2026-10-31,App crashes on launch
+2290,iPhone 14,iOS 20.1 beta 3,crash,high,2026-10-31,Messages force closes
+2291,iPad Air,iPadOS 20.1 beta 3,crash,low,2026-10-31,Camera app crashes on zoom
+2292,MacBook Pro,macOS 16 beta 4,performance,high,2026-10-31,Spinning beach ball on launch
+2293,MacBook Air,macOS 16 beta 4,battery,medium,2026-10-31,Battery drains fast overnight
+2294,MacBook Air,macOS 16 beta 4,performance,critical,2026-10-31,Lag when switching apps
+2295,Apple Watch Series 10,watchOS 13 beta 2,UI bug,medium,2026-10-31,Button misaligned in Settings
+2296,MacBook Air,macOS 16 beta 4,connectivity,medium,2026-11-01,Wi-Fi drops intermittently
+2297,MacBook Air,macOS 16 beta 4,battery,medium,2026-11-01,Battery drains fast overnight
+2298,iPad Air,iPadOS 20.1 beta 3,performance,low,2026-11-01,Lag typing in Notes
+2299,Apple Watch Series 10,watchOS 13 beta 2,battery,medium,2026-11-01,Battery drains during Apple Pencil use
+2300,Apple Watch Series 10,watchOS 13 beta 2,UI bug,medium,2026-11-01,Widget not updating
+2301,iPhone 15 Pro,iOS 20.1 beta 3,battery,low,2026-11-01,Standby drain higher than usual
+2302,Apple Watch Series 10,watchOS 13 beta 2,battery,low,2026-11-01,Phone hot and draining fast
+2303,iPhone 13,iOS 20.1 beta 2,UI bug,high,2026-11-01,Widget not updating
+2304,MacBook Pro,macOS 16 beta 4,battery,low,2026-11-01,Battery drains in sleep mode
+2305,iPad Pro,iPadOS 20.1 beta 3,UI bug,low,2026-11-01,Notification banner stuck on screen
+2306,iPhone 15 Pro,iOS 20.1 beta 3,crash,low,2026-11-01,App freezes then crashes
+2307,iPhone 15 Pro,iOS 20.1 beta 3,battery,medium,2026-11-01,Battery drains fast after update
+2308,Apple Watch Series 10,watchOS 13 beta 2,crash,critical,2026-11-01,App crash on orientation change
+2309,iPad Air,iPadOS 20.1 beta 3,battery,medium,2026-11-01,Standby drain higher than usual
+2310,MacBook Pro,macOS 16 beta 4,connectivity,high,2026-11-01,Cellular signal drops after update
+2311,iPad Pro,iPadOS 20.1 beta 3,UI bug,medium,2026-11-02,Split view glitch
+2312,iPhone 14,iOS 20.1 beta 3,battery,low,2026-11-02,Battery drains fast overnight
+2313,iPad Air,iPadOS 20.1 beta 3,connectivity,medium,2026-11-02,Cellular signal drops after update
+2314,iPhone 13,iOS 20.1 beta 2,battery,high,2026-11-02,Battery drains during Apple Pencil use
+2315,Apple Watch Series 10,watchOS 13 beta 2,crash,critical,2026-11-02,Random reboot during call
+2316,iPhone 15,iOS 20.1 beta 3,crash,high,2026-11-02,Random reboot during call
+2317,iPad Air,iPadOS 20.1 beta 3,UI bug,low,2026-11-02,Keyboard overlaps text field
+2318,MacBook Pro,macOS 16 beta 4,crash,high,2026-11-02,App crashes on launch
+2319,iPhone 15 Pro,iOS 20.1 beta 3,battery,low,2026-11-02,Phone hot and draining fast
+2320,MacBook Air,macOS 16 beta 4,UI bug,medium,2026-11-02,Menu bar icon missing
+2321,iPhone 15 Pro,iOS 20.1 beta 3,connectivity,low,2026-11-02,Hotspot disconnects randomly
+2322,iPhone 15,iOS 20.1 beta 3,battery,low,2026-11-02,Standby drain higher than usual
+2323,MacBook Pro,macOS 16 beta 4,performance,medium,2026-11-02,Lag typing in Notes
+2324,iPhone 13,iOS 20.1 beta 2,battery,low,2026-11-02,Phone hot and draining fast
+2325,iPhone 15 Pro,iOS 20.1 beta 3,UI bug,high,2026-11-02,Notification banner stuck on screen
+2326,Apple Watch Series 10,watchOS 13 beta 2,battery,low,2026-11-02,Phone hot and draining fast
+2327,iPhone 15,iOS 20.1 beta 3,crash,low,2026-11-02,Messages force closes
+2328,iPhone 14,iOS 20.1 beta 3,battery,low,2026-11-02,Battery drains fast overnight
+2329,iPhone 15,iOS 20.1 beta 3,performance,medium,2026-11-02,Slow app switching
+2330,MacBook Pro,macOS 16 beta 4,performance,low,2026-11-02,Scrolling stutter in Photos
+2331,iPad Air,iPadOS 20.1 beta 3,crash,high,2026-11-02,App crashes on launch
+2332,MacBook Pro,macOS 16 beta 4,crash,critical,2026-11-02,Crash on incoming call
+2333,MacBook Pro,macOS 16 beta 4,performance,high,2026-11-02,Spinning beach ball on launch
+2334,iPad Pro,iPadOS 20.1 beta 3,crash,low,2026-11-02,Crash on incoming call
